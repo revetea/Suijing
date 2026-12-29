@@ -2,6 +2,10 @@
 
 把手机当作《极限竞速：地平线 6》的竖屏取景器。Windows 端采集游戏画面，手机通过局域网取景、转动镜头和拍摄。配对后可在手机上切换镜头。
 
+[**下载 Windows 电脑端（EXE）**](https://github.com/revetea/Suijing/releases/latest/download/Suijing-PC.exe) · [**下载安卓手机端（APK）**](https://github.com/revetea/Suijing/releases/latest/download/Suijing-Android.apk) · [版本说明与校验值](https://github.com/revetea/Suijing/releases/latest)
+
+安卓 APK 已签名。Windows EXE 未做代码签名，系统可能提示发布者未知。iPhone 和 iPad 仅提供[实验性源码](ios)，未做真机验证。
+
 ## 推荐的两个 HorizonLens 模式
 
 | 想拍什么 | 手机选择 | 镜头怎么动 |
@@ -15,7 +19,7 @@
 
 ## 开始取景
 
-1. 本仓库发布源码。按 [构建说明](docs/BUILD.md) 准备 Windows 和手机端。两端使用相同版本。电脑选择「FH6 · 手机选镜头」，点「开始等待」。
+1. 下载同一版本的两端程序。安卓安装 APK，电脑把 EXE 放在可写文件夹中直接运行，选择「FH6 · 手机选镜头」，点「开始等待」。需要自行编译或安装苹果端时，请看[构建说明](docs/BUILD.md)。
 2. 在同一可信局域网内，安卓搜索电脑，或在手机输入电脑端显示的 IPv4 地址。核对两端六位数字，只在一致时点「允许手机控镜」。切回前台游戏。
 3. 从单人驾驶画面停车，退出游戏自带的摄影或无人机模式。安卓点下方当前模式名，iPhone 点「镜头」，选择上表之一。等角度显示后再操作。无人机需额外等车外机位确认。
 4. 结束时点「关闭并释放」。电脑按 **Ctrl + F8** 立即断开。
