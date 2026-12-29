@@ -1,0 +1,33 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {};
+objectVersion = 56;
+objects = {
+AAAAAAAAAAAAAAAAAAAAAA28 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSession.swift; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAA32 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA28; };
+AAAAAAAAAAAAAAAAAAAAAA29 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuijingApp.swift; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAA33 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA29; };
+AAAAAAAAAAAAAAAAAAAAAA2A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wire.swift; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAA34 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA2A; };
+AAAAAAAAAAAAAAAAAAAAAA2B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAlbum.swift; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAA35 = { isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA2B; };
+AAAAAAAAAAAAAAAAAAAAAAA1 = { isa = PBXProject; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAAC; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, "zh-Hans",); mainGroup = AAAAAAAAAAAAAAAAAAAAAAA2; productRefGroup = AAAAAAAAAAAAAAAAAAAAAAA3; projectDirPath = ""; projectRoot = ""; targets = (AAAAAAAAAAAAAAAAAAAAAAA4,); };
+AAAAAAAAAAAAAAAAAAAAAAA2 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAAA5,AAAAAAAAAAAAAAAAAAAAAAA3,); sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAAA3 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAAA6,); name = Products; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAAA4 = { isa = PBXNativeTarget; buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA16; buildPhases = (AAAAAAAAAAAAAAAAAAAAAAA7,AAAAAAAAAAAAAAAAAAAAAAA8,AAAAAAAAAAAAAAAAAAAAAAA9,); buildRules = (); dependencies = (); name = Suijing; productName = Suijing; productReference = AAAAAAAAAAAAAAAAAAAAAAA6; productType = "com.apple.product-type.application"; };
+AAAAAAAAAAAAAAAAAAAAAAA5 = { isa = PBXGroup; children = (AAAAAAAAAAAAAAAAAAAAAA28,AAAAAAAAAAAAAAAAAAAAAA29,AAAAAAAAAAAAAAAAAAAAAA2A,AAAAAAAAAAAAAAAAAAAAAA2B,AAAAAAAAAAAAAAAAAAAAAA1E,); path = Suijing; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAAA6 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Suijing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+AAAAAAAAAAAAAAAAAAAAAA1E = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+AAAAAAAAAAAAAAAAAAAAAAA7 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AAAAAAAAAAAAAAAAAAAAAA32,AAAAAAAAAAAAAAAAAAAAAA33,AAAAAAAAAAAAAAAAAAAAAA34,AAAAAAAAAAAAAAAAAAAAAA35,); runOnlyForDeploymentPostprocessing = 0; };
+AAAAAAAAAAAAAAAAAAAAAAA8 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+AAAAAAAAAAAAAAAAAAAAAAA9 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+AAAAAAAAAAAAAAAAAAAAAAAA = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+AAAAAAAAAAAAAAAAAAAAAAAB = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+AAAAAAAAAAAAAAAAAAAAAAAC = { isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAAAA,AAAAAAAAAAAAAAAAAAAAAAAB,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+AAAAAAAAAAAAAAAAAAAAAA14 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Suijing; PRODUCT_BUNDLE_IDENTIFIER = org.suijing.mobile; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Suijing/Info.plist; GENERATE_INFOPLIST_FILE = NO; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+AAAAAAAAAAAAAAAAAAAAAA15 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Suijing; PRODUCT_BUNDLE_IDENTIFIER = org.suijing.mobile; TARGETED_DEVICE_FAMILY = "1,2"; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Suijing/Info.plist; GENERATE_INFOPLIST_FILE = NO; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+AAAAAAAAAAAAAAAAAAAAAA16 = { isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAA14,AAAAAAAAAAAAAAAAAAAAAA15,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+};
+rootObject = AAAAAAAAAAAAAAAAAAAAAAA1;
+}
