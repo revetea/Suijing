@@ -10,7 +10,7 @@
 .\build-windows.ps1
 ```
 
-脚本下载固定的 HorizonLens v1.3.0 源码归档和 CPython 3.12.10 嵌入版，校验 SHA-256，再安装 `camera/requirements.txt` 中列出的 Python 依赖。采集库由 `capture/lens.c` 编译。目标文件为 `out/Suijing-PC.exe`。首次开启镜头服务需要程序所在目录可写。
+脚本下载固定的 HorizonLens v1.3.0 源码归档和 CPython 3.12.10 嵌入版，校验 SHA-256，再按 `camera/requirements.txt` 中锁定的版本和 SHA-256 安装 Python 依赖。采集库由 `capture/lens.c` 编译。目标文件为 `out/Suijing-PC.exe`。首次开启镜头服务需要程序所在目录可写。
 
 离线构建可预先放置 `.cache/Source-v1.3.0.zip`、`.cache/python312-embed.zip` 和 `.cache/deps/`，然后添加 `-Offline` 参数。归档哈希不符时请检查上游版本及来源。不要跳过完整性校验。
 
@@ -35,7 +35,7 @@ keytool -genkeypair -alias suijing -keyalg RSA -keysize 3072 -validity 10000 -st
 
 在 Mac 上用 Xcode 15 或更高版本打开 `ios/Suijing.xcodeproj`。选择自己的签名团队和唯一的 Bundle Identifier，选择 iOS 16 或更高版本的设备运行。电脑使用「FH6 · 手机选镜头」，在手机手填局域网地址。仓库不含签名证书或可安装 IPA。
 
-苹果端只实现两种 HorizonLens 模式和仅取景。没有安卓端的音频、USB、自动发现或 2K / 4K 录制。模拟器编译不代表实机已通过配对、转向、变焦、录像或相册测试。
+苹果端只实现两种 HorizonLens 模式和仅取景。没有安卓端的音频、USB、自动发现或 2K / 4K 录制。Xcode 模拟器编译已通过，配对、转向、变焦、录像与相册写入均未做真机验证。
 
 ## 隔离测试
 

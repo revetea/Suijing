@@ -20,7 +20,7 @@ function Get-SuijingSource([string]$Name,[string]$Uri,[string]$Hash){
 Get-SuijingSource 'Source-v1.3.0.zip' 'https://github.com/DVS-code/HorizonLens-FH6/archive/refs/tags/v1.3.0.zip' '9be827cb6b509e812773a407038b20fa39a5f8e80f91a07617767535cb58f0fa'
 Get-SuijingSource 'python312-embed.zip' 'https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip' '4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3'
 if(!$Offline){
-    & $Python -m pip install --disable-pip-version-check --only-binary=:all: --no-deps --no-compile --upgrade --target "$cache\deps" -r camera/requirements.txt
+    & $Python -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes --no-deps --no-compile --upgrade --target "$cache\deps" -r camera/requirements.txt
     if($LASTEXITCODE){throw 'Dependency installation failed'}
 }
 & $Python -X utf8 camera/package_core.py
